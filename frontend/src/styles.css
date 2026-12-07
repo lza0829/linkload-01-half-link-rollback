@@ -165,3 +165,45 @@ th {
   .rail { flex-direction: row; align-items: center; overflow-x: auto; }
   .rail-nav { flex-direction: row; }
 }
+
+/* ---- 半截链装回滚：回滚页 ---- */
+.row { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.8rem; }
+.row-label { font-size: 0.8rem; color: var(--mute); min-width: 3.2rem; }
+.banner-txt { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; font-size: 0.85rem; }
+.banner-txt .pill { font-weight: 600; }
+.pill { padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.8rem; }
+.pill.绿 { background: #e2f0e7; color: var(--ok); }
+.pill.黄 { background: #f6efd9; color: #8a6a1f; }
+.pill.红 { background: #f7e3de; color: var(--danger); }
+
+.acts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.9rem; }
+button.act.danger { border-color: var(--danger); color: var(--danger); }
+button.act.danger:hover { background: #f9ece8; }
+
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 0.8rem; margin-bottom: 0.9rem; }
+.box { border: 1px solid var(--line); background: #fff; border-radius: 4px; padding: 0.8rem 0.9rem; }
+.box h3 { margin: 0 0 0.6rem; font-family: var(--font-display); font-size: 0.98rem; color: var(--moss); }
+
+.证单 { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+.证 { display: grid; grid-template-columns: 5rem 5rem 5rem 1fr auto; gap: 0.4rem; font-size: 0.84rem;
+      padding: 0.35rem 0.45rem; border: 1px solid var(--line); border-radius: 4px; background: #fbfdfb; }
+.证.focus { border-color: var(--copper); box-shadow: 0 0 0 1px rgba(184,92,56,0.25) inset; }
+.证 .证号 { color: var(--copper-dim); font-weight: 600; }
+.证 .态 { color: var(--mute); }
+
+.残单 { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+.残单 li { display: flex; gap: 0.8rem; font-size: 0.85rem; padding: 0.35rem 0.45rem;
+           border: 1px solid #eccfc7; background: #fdf3f0; border-radius: 4px; }
+.残单 li b { color: var(--danger); }
+.dim { color: var(--mute); font-size: 0.8rem; }
+.good { color: var(--ok); }
+.bad { color: var(--danger); }
+.stat.bad b { color: var(--danger); }
+.empty.good { color: var(--ok); }
+
+.事单 { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+.事单 li { display: flex; flex-wrap: wrap; gap: 0.7rem; font-size: 0.82rem; padding: 0.35rem 0.5rem;
+           border: 1px solid var(--line); border-radius: 4px; background: #fbfdfb; }
+.事单 li.bad { border-color: #eccfc7; background: #fdf3f0; }
+.事单 li.good { border-color: #cbe4d4; background: #f0f8f3; }
+.事单 .证号 { color: var(--copper-dim); font-weight: 600; }

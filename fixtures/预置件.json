@@ -1,4 +1,6 @@
 [
   {"件名": "boot.o", "架构文": "amd64", "符号": ["_start", "init"]},
-  {"件名": "lib.o", "架构文": "amd64", "符号": ["puts", "len"]}
+  {"件名": "lib.o", "架构文": "amd64", "符号": ["puts", "len"]},
+  {"件名": "half_link_ok.o", "架构文": "amd64", "符号": ["_start", "init"]},
+  {"件名": "half_link_torn.o", "架构文": "amd64", "符号": ["_start", "init"]}
 ]
